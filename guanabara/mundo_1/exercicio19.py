@@ -1,3 +1,5 @@
+# exercicio 19: sorteio de aluno
+
 import random
 
 quantidade = int(input("quantos alunos deseja adicionar: "))
