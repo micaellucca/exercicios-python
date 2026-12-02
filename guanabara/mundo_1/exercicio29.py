@@ -1,3 +1,5 @@
+# exercicio 29: jogo de adivinhação
+
 import random
 
 numero = random.randint(0,5)
