@@ -1,3 +1,5 @@
+# exercicio 32: verificador de palíndromo
+
 word = input("verificador de palindromo: ").strip().lower()
 reverse_word = word[::-1]
 
