@@ -1,3 +1,5 @@
+# exercicio 36: aumento de salário
+
 salario = float(input("digite seu salario: ").replace(",","."))
 
 if salario <= 0:
