@@ -1,3 +1,5 @@
+# exercicio 35: maior e menor número
+
 #forma dificil
 lista = []
 quantidade = int(input("quantos numeros deseja adicionar: "))
