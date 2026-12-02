@@ -1,4 +1,4 @@
-# exercicio 24: verificador de cidade santa
+# exercicio 24: verificador de cidade
 
 """
 o programa será um verificador, o programa deverá verificar se a cidade onde eu morava começa com a palavra SANTA,
