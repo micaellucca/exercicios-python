@@ -1,3 +1,5 @@
+# exercicio 22: analisador de nome
+
 nome = input("digite seu nome: ")
 print(nome.upper())
 print(nome.lower())
