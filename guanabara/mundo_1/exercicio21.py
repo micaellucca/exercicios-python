@@ -1,3 +1,5 @@
+# exercicio 21: tocador de música
+
 import pygame
 
 pygame.init()
