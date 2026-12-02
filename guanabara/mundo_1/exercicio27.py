@@ -1,3 +1,5 @@
+# exercicio 27: contador da letra A
+
 nome = input("digite seu nome: ").strip().lower()
 letra_a = nome.count("a")
 primeiro_a = nome.find("a")
