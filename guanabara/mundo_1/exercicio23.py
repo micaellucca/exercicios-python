@@ -1,3 +1,5 @@
+# exercicio 23: separador de dígitos
+
 numero = int(input("digite seu numero: "))
 
 unidade = numero % 10
