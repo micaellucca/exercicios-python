@@ -1,3 +1,5 @@
+# exercicio 33: preço da passagem
+
 distance = float(input("digite a distancia percorrida: ").replace(",", "."))
 distance = int(distance)
 
