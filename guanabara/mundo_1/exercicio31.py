@@ -1,3 +1,5 @@
+# exercicio 31: par ou ímpar
+
 try:
     numero = int(input("digite seu numero: "))
 
