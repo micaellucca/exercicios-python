@@ -1,3 +1,5 @@
+# exercicio 30: radar de velocidade
+
 vel_min = 0
 vel_max = 80
 
