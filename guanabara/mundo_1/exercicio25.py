@@ -1,4 +1,4 @@
-# exercicio 25: procura lucca no nome
+# exercicio 25: procurar nome
 
 """criar um programa para verificar se existe silva no nome de uma pessoa"""
 
